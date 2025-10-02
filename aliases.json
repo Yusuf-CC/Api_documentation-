@@ -1,0 +1,13 @@
+{
+    "arc-challenge": {
+    "owner": "ericsson-iap",
+    "repo": "python-sample-app",
+    "ref": "main"
+    },
+    "acme-api": {
+    "owner": "your-org",
+    "repo": "confidential-acme-templates",
+    "path": "backend/api-boilerplate",
+    "ref": "prod"
+    }
+    }

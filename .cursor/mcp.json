@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "boilerplate-github": {
+      "command": "/opt/homebrew/bin/node",
+      "args": ["/Users/yucc/Desktop/mcp-boilerplate/dist/server.js"],
+      "env": {
+        "GITHUB_TOKEN": "${env:GITHUB_TOKEN}",
+        "DEFAULT_REF": "main",
+        "ALIASES_FILE": "/Users/yucc/Desktop/mcp-boilerplate/aliases.json"
+      }
+    }
+  }
+}
